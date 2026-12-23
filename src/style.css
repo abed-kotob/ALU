@@ -1,0 +1,199 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #020617;
+  color: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  margin: 0 0 1rem;
+}
+
+.site-header {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.02em;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 1rem;
+  color: #64748b;
+  font-size: 0.875rem;
+  border-top: 1px solid #1e293b;
+}
+
+/* Hub */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  display: block;
+  padding: 1.25rem;
+  border-radius: 14px;
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: #38bdf8;
+}
+
+.card h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+.card p {
+  margin: 0;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+
+/* Game page */
+.game {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.back {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.info {
+  margin: 0;
+  min-height: 1.4em;
+  text-align: center;
+  color: #cbd5e1;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn:hover {
+  border-color: #38bdf8;
+}
+
+/* Snake / Breakout canvas */
+.canvas {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #1e293b;
+  background: #0f172a;
+  touch-action: none;
+}
+
+/* Memory Match */
+.memory-board {
+  display: grid;
+  grid-template-columns: repeat(4, 72px);
+  gap: 8px;
+}
+
+.mem-card {
+  width: 72px;
+  height: 72px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #475569;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.mem-card.open {
+  background: #334155;
+  color: inherit;
+}
+
+.mem-card.matched {
+  background: #14532d;
+  border-color: #22c55e;
+  cursor: default;
+}
+
+/* Tic-Tac-Toe */
+.ttt-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 96px);
+  gap: 8px;
+}
+
+.ttt-cell {
+  width: 96px;
+  height: 96px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  font-size: 2.5rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ttt-cell:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.ttt-cell.x {
+  color: #38bdf8;
+}
+
+.ttt-cell.o {
+  color: #f472b6;
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+}
