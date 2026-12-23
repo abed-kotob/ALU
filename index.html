@@ -1,18 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="midnight">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Small browser games: Snake, Memory Match, Tic-Tac-Toe and Breakout." />
+    <meta name="description" content="100 free browser games: arcade, action, sports, puzzle, strategy, word and brain games. No sign-up." />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕹️</text></svg>" />
-    <title>Arcade - Web Games</title>
+    <title>Arcade - 100 free web games</title>
   </head>
   <body>
     <header class="site-header">
-      <a class="logo" href="#/">Arcade</a>
+      <a class="logo" href="#/">🕹️ Arcade</a>
+      <label class="theme-picker">
+        <span>Theme</span>
+        <select id="theme"></select>
+      </label>
     </header>
     <main id="app"></main>
-    <footer class="site-footer">Arcade · web games</footer>
+    <footer class="site-footer">Arcade · 100 web games · scores are saved on this device</footer>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
